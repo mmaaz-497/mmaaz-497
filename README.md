@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Muhammad Maaz
 
-🚀 **Full-Stack AI Engineer**  
+🚀 **Full-Stack & AI Engineer**  
 I build **end-to-end AI-powered applications** — from intelligent agents and secure backends to modern, responsive frontends.
 
 My focus is not just models, but **complete systems**:
